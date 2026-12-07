@@ -53,6 +53,18 @@ We document the consequences of losing a job across countries using a harmonized
 
 ## Working Papers
 
+Acabbi, Edoardo M., <a href="https://andrealati.github.io"> Alati, Andrea</a> and <a href="https://francescodelprato.github.io/"> Del Prato, Francesco</a> (2026).
+<br>**Who Bears the Markdown?** <a href="{{ site.url }}/docs/AADP.pdf" class="{{ site.pdf_icon }}" title="{{ site.pdf_title }}" id="icon"></a>
+<br> <sub> New draft!! (December 2026) </sub>
+
+<details>
+<summary><b> Abstract. </b></summary>
+
+We estimate a production function on Portuguese administrative data to measure each worker's markdown (marginal product over pay) without a wage-setting model. We find that marginal products vary mostly across firms and pay mostly across workers, so markdowns differ widely both within and across employers. Inside the firm, coworker differences account for 39 percent of markdown variance and mainly affect pay distribution rather than output. Across firms, pay is only 2.4 percent higher where the same worker produces 10 percent more, and cutting persistent cross-firm markdown variance by 10 percent raises value added by 4.7 percent. Existing models of monopsony and compensating differentials reproduce only a small share of these costly cross-firm differences.
+
+</details>
+
+<br>
 Acabbi, Edoardo M., <a href="https://andrealati.github.io"> Alati, Andrea</a>, <a href="https://lucamazzone.github.io/"> Mazzone, Luca</a> and <a href="https://martamorazzoni.weebly.com/"> Morazzoni, Marta</a> (2026).
 <br>**Sorting into Entrepreneurial Teams.** <a href="{{ site.url }}/docs/AAMM_team.pdf" class="{{ site.pdf_icon }}" title="{{ site.pdf_title }}" id="icon"></a>
 <br> <sub> New Version!! (August 2026) </sub>
@@ -115,9 +127,6 @@ We test whether firms use flexible contracts to limit the effects of labor-induc
 Acabbi, Edoardo M., <a href="https://andrealati.github.io"> Alati, Andrea</a>, <a href="https://www.bengriffy.com/"> Griffy, Ben</a>, <a href="https://lucamazzone.github.io/"> Mazzone, Luca</a>, and <a href="https://sites.google.com/site/stanrabinovicheconomics/">Rabinovich, Stanislav</a>.
 <br>**The Optimal Design of Job Retention Schemes.**
 
-<br>
-Acabbi, Edoardo M., <a href="https://andrealati.github.io"> Alati, Andrea</a>, <a href="https://francescodelprato.github.io/"> Del Prato, Francesco</a>.
-<br>**Who Bears the Markdown?**
 
 ---
 
