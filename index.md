@@ -54,7 +54,7 @@ We document the consequences of losing a job across countries using a harmonized
 ## Working Papers
 
 Acabbi, Edoardo M., <a href="https://andrealati.github.io"> Alati, Andrea</a> and <a href="https://francescodelprato.github.io/"> Del Prato, Francesco</a> (2026).
-<br>**Who Bears the Markdown?** <a href="{{ site.url }}/docs/AADP.pdf" class="{{ site.pdf_icon }}" title="{{ site.pdf_title }}" id="icon"></a>
+<br>**Who Bears the Markdown?** <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7796918" class="{{ site.pdf_icon }}" title="{{ site.pdf_title }}" id="icon"></a>
 <br> <sub> New draft!! (December 2026) </sub>
 
 <details>
