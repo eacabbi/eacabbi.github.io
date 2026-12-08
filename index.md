@@ -106,7 +106,7 @@ Using administrative data, we document that workers acquire more human capital a
 <br>
 Acabbi, Edoardo M. and <a href="https://andrealati.github.io"> Alati, Andrea </a> (2025).  
 **Defusing Leverage: Liquidity Management and Labor Contracts.** <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4698308" class="{{ site.pdf_icon }}" title="{{ site.pdf_title }}" id="icon"></a>
-<br><sub>Part of the VistInps project. New version! (November 2025) </sub>
+<br><sub>Part of the VisitInps project. New version! (November 2025) </sub>
 
 <details>
 <summary><b> Abstract. </b></summary>
